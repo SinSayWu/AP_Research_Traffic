@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+
+    <!-- Vehicle type -->
+    <vType id="car"
+           accel="2.6"
+           decel="4.5"
+           sigma="0.5"
+           length="5.0"
+           maxSpeed="16.67"
+           guiShape="passenger"/>
+
+    <!--
+      Flows between all boundary entry/exit edges.
+      Probability = 0.007 per second per OD pair.
+      8 origins × 7 destinations = 56 flows
+      → total ≈ 0.392 veh/s across network (~1410 veh/h).
+      You can tune this by changing probability.
+    -->
+
+    <!-- From n1_w (west of n1) -->
+    <flow id="flow_n1w_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1w_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1w_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1w_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1w_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1w_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1w_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_w_n1" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n3_w (west of n3) -->
+    <flow id="flow_n3w_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3w_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3w_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3w_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3w_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3w_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3w_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_w_n3" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n1_n (north of n1) -->
+    <flow id="flow_n1n_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1n_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1n_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1n_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1n_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1n_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n1n_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n1_n_n1" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n2_n (north of n2) -->
+    <flow id="flow_n2n_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2n_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2n_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2n_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2n_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2n_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2n_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_n_n2" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n2_e (east of n2) -->
+    <flow id="flow_n2e_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2e_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2e_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2e_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2e_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2e_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n2e_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n2_e_n2" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n4_e (east of n4) -->
+    <flow id="flow_n4e_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4e_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4e_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4e_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4e_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4e_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4e_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_e_n4" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n3_s (south of n3) -->
+    <flow id="flow_n3s_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3s_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3s_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3s_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3s_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3s_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n3s_to_n4s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n3_s_n3" to="e_n4_n4_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+    <!-- From n4_s (south of n4) -->
+    <flow id="flow_n4s_to_n1w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n1_n1_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4s_to_n3w" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n3_n3_w"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4s_to_n1n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n1_n1_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4s_to_n2n" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n2_n2_n"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4s_to_n2e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n2_n2_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4s_to_n4e" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n4_n4_e"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+    <flow id="flow_n4s_to_n3s" type="car" begin="0" end="3600" probability="0.007"
+          from="e_n4_s_n4" to="e_n3_n3_s"
+          departLane="random" departPos="random_free" departSpeed="max"/>
+
+</routes>

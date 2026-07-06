@@ -1,0 +1,35 @@
+<routes>
+    <vType id="car" accel="2" decel="3" sigma="0.5" length="5" maxSpeed="20"/>
+
+    <!-- Flow from north → south -->
+    <flow id="north_south"
+          begin="0" end="3600" probability="0.1"
+          from="north_in" to="south_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- Flow from south → north -->
+    <flow id="south_north"
+          begin="0" end="3600" probability="0.1"
+          from="south_in" to="north_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- Flow from east → west -->
+    <flow id="east_west"
+          begin="0" end="3600" probability="0.1"
+          from="east_in" to="west_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- Flow from west → east -->
+    <flow id="west_east"
+          begin="0" end="3600" probability="0.1"
+          from="west_in" to="east_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+</routes>

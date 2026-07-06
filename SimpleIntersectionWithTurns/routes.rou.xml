@@ -1,0 +1,104 @@
+<routes>
+    <vType id="car" accel="2" decel="3" sigma="0.5" length="5" maxSpeed="20"/>
+
+    <!-- ========== NORTH APPROACH ========== -->
+    <!-- north -> south (straight) -->
+    <flow id="north_south"
+          begin="0" end="3600" probability="0.06"
+          from="north_in" to="south_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- north -> west (right turn) -->
+    <flow id="north_west"
+          begin="0" end="3600" probability="0.03"
+          from="north_in" to="west_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- north -> east (left turn) -->
+    <flow id="north_east"
+          begin="0" end="3600" probability="0.01"
+          from="north_in" to="east_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- ========== SOUTH APPROACH ========== -->
+    <!-- south -> north (straight) -->
+    <flow id="south_north"
+          begin="0" end="3600" probability="0.06"
+          from="south_in" to="north_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- south -> east (right turn) -->
+    <flow id="south_east"
+          begin="0" end="3600" probability="0.03"
+          from="south_in" to="east_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- south -> west (left turn) -->
+    <flow id="south_west"
+          begin="0" end="3600" probability="0.01"
+          from="south_in" to="west_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- ========== EAST APPROACH ========== -->
+    <!-- east -> west (straight) -->
+    <flow id="east_west"
+          begin="0" end="3600" probability="0.06"
+          from="east_in" to="west_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- east -> south (right turn) -->
+    <flow id="east_south"
+          begin="0" end="3600" probability="0.03"
+          from="east_in" to="south_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- east -> north (left turn) -->
+    <flow id="east_north"
+          begin="0" end="3600" probability="0.01"
+          from="east_in" to="north_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- ========== WEST APPROACH ========== -->
+    <!-- west -> east (straight) -->
+    <flow id="west_east"
+          begin="0" end="3600" probability="0.06"
+          from="west_in" to="east_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- west -> north (right turn) -->
+    <flow id="west_north"
+          begin="0" end="3600" probability="0.03"
+          from="west_in" to="north_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+    <!-- west -> south (left turn) -->
+    <flow id="west_south"
+          begin="0" end="3600" probability="0.01"
+          from="west_in" to="south_out"
+          type="car"
+          departLane="random"
+          departSpeed="0"/>
+
+</routes>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <!-- 4 signalized intersections in a 2x2 grid -->
+    <node id="n1" x="0.0"   y="100.0" type="traffic_light"/>
+    <node id="n2" x="100.0" y="100.0" type="traffic_light"/>
+    <node id="n3" x="0.0"   y="0.0"   type="traffic_light"/>
+    <node id="n4" x="100.0" y="0.0"   type="traffic_light"/>
+
+    <!-- Outer boundary nodes (sources/sinks) -->
+    <node id="n1_w" x="-100.0" y="100.0" type="priority"/>
+    <node id="n1_n" x="0.0"    y="200.0" type="priority"/>
+
+    <node id="n2_n" x="100.0"  y="200.0" type="priority"/>
+    <node id="n2_e" x="200.0"  y="100.0" type="priority"/>
+
+    <node id="n3_w" x="-100.0" y="0.0"   type="priority"/>
+    <node id="n3_s" x="0.0"    y="-100.0" type="priority"/>
+
+    <node id="n4_s" x="100.0"  y="-100.0" type="priority"/>
+    <node id="n4_e" x="200.0"  y="0.0"    type="priority"/>
+</nodes>
